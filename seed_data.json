@@ -1,0 +1,162 @@
+{
+  "description": "Simplified seed data for Graphiti vs Mem0 comparison. Extracted from Synapse Cortex seed_demo.json.",
+  "user_id": "demy",
+  "sessions": [
+    {
+      "id": "diagnosis_1",
+      "title": "Understanding the diagnosis",
+      "reference_time": "2025-02-09T00:25:00Z",
+      "messages": [
+        {
+          "role": "user",
+          "content": "I got the report back from the psychologist two days ago. It's official. ASD Level 1. I thought I would just be relieved because Noa was right and they've been suggesting this for a year, but I feel weirdly devastated? I don't even know why I'm crying."
+        },
+        {
+          "role": "assistant",
+          "content": "It makes complete sense to feel devastated alongside the relief. Receiving this diagnosis at 26 means you're also looking back at a lifetime of unexplained struggles."
+        },
+        {
+          "role": "user",
+          "content": "It's like I'm mourning all those years I spent thinking I was just fundamentally broken or failing at being a normal person. I spent so much energy performing a version of myself that didn't even exist. It's exhausting just thinking about how hard I tried."
+        },
+        {
+          "role": "assistant",
+          "content": "That performance — the masking — takes a profound physical and emotional toll. You're fully allowed to grieve the understanding and support you didn't get when you were younger."
+        },
+        {
+          "role": "user",
+          "content": "Grieving is exactly the right word. I feel angry, too. If I had known earlier, maybe my 20s wouldn't have been so full of burnout. But at least now I know why I need routines so badly, or why I completely shut down after socializing."
+        },
+        {
+          "role": "assistant",
+          "content": "Your routines and recovery time are not character flaws — they are necessary regulatory tools. You can start prioritizing them without the heavy layer of self-blame."
+        },
+        {
+          "role": "user",
+          "content": "Yeah. Permission. That's what I need to practice. I'm going to call Noa tonight and tell them the final results. They'll get it, especially since they went through something similar with their ADHD diagnosis."
+        },
+        {
+          "role": "assistant",
+          "content": "Noa is a safe person to share this with. Having someone who understands the neurodivergent experience will make a real difference as you process this."
+        }
+      ]
+    },
+    {
+      "id": "work_2",
+      "title": "Feedback from Marco",
+      "reference_time": "2025-08-07T00:25:00Z",
+      "messages": [
+        {
+          "role": "user",
+          "content": "My tech lead Marco gave me feedback today during our 1-on-1. He said I'm 'hard to read' in standups and that I often seem 'disengaged' when others are speaking. I wasn't disengaged at all, I was just processing the technical details he was talking about."
+        },
+        {
+          "role": "assistant",
+          "content": "Marco's feedback that you are 'hard to read' is triggering the same wound around constantly performing 'normalcy' for others — the root of your masking exhaustion."
+        },
+        {
+          "role": "user",
+          "content": "Yes! It stings in that exact specific way. It feels like I'm failing a social test I didn't even know I was taking. But I can't just tell Marco I'm autistic. I don't want to be treated like a liability or a diversity case."
+        },
+        {
+          "role": "assistant",
+          "content": "You don't have to disclose your diagnosis. Instead, you can translate your processing style into corporate language that Marco will understand as a professional working style."
+        },
+        {
+          "role": "user",
+          "content": "Maybe I can just tell him that I process information deeply, so I tend to listen quietly instead of reacting visually in the moment. I can frame it as a focus thing, rather than a neurological difference."
+        },
+        {
+          "role": "assistant",
+          "content": "That reframes your lack of neurotypical eye contact from 'disengagement' to 'deep engagement.' It validates his observation while completely changing the meaning."
+        },
+        {
+          "role": "user",
+          "content": "I like that. It's true, and it protects me from having to explain my whole life to him. I'll send him a message tomorrow clarifying my communication style so it's documented."
+        },
+        {
+          "role": "assistant",
+          "content": "Sending that message is a perfect proactive boundary that advocates for your needs using language that fits the professional environment."
+        }
+      ]
+    },
+    {
+      "id": "training_1",
+      "title": "Blue belt promotion at Roots MMA",
+      "reference_time": "2025-04-10T02:18:20Z",
+      "messages": [
+        {
+          "role": "user",
+          "content": "I just got promoted to blue belt tonight at Roots MMA! I'm thrilled, but honestly the ceremony itself was completely overwhelming. Everyone watching, Coach Paulo saying all these kind things... I just didn't know how to arrange my face to look correctly happy."
+        },
+        {
+          "role": "assistant",
+          "content": "Congratulations on the blue belt! It's completely expected that the ceremony felt overwhelming — being the center of attention with pressure to perform the 'correct' emotion is exhausting."
+        },
+        {
+          "role": "user",
+          "content": "Yeah, I was hyper-aware of my expression the whole time. But anyway, I'm just glad it's done. I've been obsessively drilling this specific single-leg X guard entry from butterfly guard, and it finally clicked perfectly in live sparring today against a bigger guy."
+        },
+        {
+          "role": "assistant",
+          "content": "That's an excellent technical breakthrough. The single-leg X is highly effective for off-balancing larger opponents."
+        },
+        {
+          "role": "user",
+          "content": "It was the off-balancing timing. Instead of just pulling myself under, I used my butterfly hook to elevate their far leg precisely when they shifted their weight forward to pass. It made them completely weightless for half a second, which let me shoot my hips under without forcing it."
+        },
+        {
+          "role": "assistant",
+          "content": "You identified the exact mechanical vulnerability and exploited it using leverage rather than strength — beautiful problem-solving."
+        },
+        {
+          "role": "user",
+          "content": "I'm exhausted but in a deeply regulated way. The physical pressure of the rolls just squishes all the static out of my brain. I don't feel anxious at all right now, just pleasantly heavy."
+        },
+        {
+          "role": "assistant",
+          "content": "That 'pleasantly heavy' feeling is deep proprioceptive input regulating your nervous system. BJJ provides the intense physical compression that physically grounds you and clears the mental static."
+        }
+      ]
+    },
+    {
+      "id": "family_1",
+      "title": "Mother Elena and childhood memories",
+      "reference_time": "2025-05-10T00:25:00Z",
+      "messages": [
+        {
+          "role": "user",
+          "content": "I can't stop thinking about this specific memory from growing up. When I was 9, Elena enrolled me in this 'social skills' class for shy kids. I just remember sitting in this horrible circle feeling like an alien while they explicitly taught us how to make small talk."
+        },
+        {
+          "role": "assistant",
+          "content": "That's a painful memory to process through the lens of your diagnosis. You were placed in an environment that treated your natural way of communicating as a deficit needing correction."
+        },
+        {
+          "role": "user",
+          "content": "I just feel so intensely protective of that kid. And I'm so angry at Elena. There was another time, at a cousin's birthday party, where it was so loud and chaotic I literally hid in the bathroom for 45 minutes. When she found me, she was furious. She dragged me out and told me to stop embarrassing her."
+        },
+        {
+          "role": "assistant",
+          "content": "When your sensory system was completely overwhelmed and you were seeking safety, you were met with anger and shame instead of comfort. The pressure was about Elena's anxiety regarding appearances, not your well-being."
+        },
+        {
+          "role": "user",
+          "content": "Exactly! It was never about me being okay, it was about me looking normal. Rodrigo's friends used to make fun of my 'weird' fixations, and she never once stopped them. She just told me to try harder to fit in so they wouldn't have a reason to tease me."
+        },
+        {
+          "role": "assistant",
+          "content": "You were failed by the adults who were supposed to protect you. Naming how unfair it was is necessary grief work that validates your childhood experience."
+        },
+        {
+          "role": "user",
+          "content": "It's just so hard because I still love her. She's my mom. But right now, the anger is so loud I don't even want to be around her. I feel bad for pulling away, but I can't look at her without remembering all of this."
+        },
+        {
+          "role": "assistant",
+          "content": "You can hold both truths at once: you love her, and you are profoundly angry at how she parented you. You're allowed to take space while your brain processes this anger."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,76 @@
+{
+  "description": "Phase 2 contradiction and update data. Introduces facts that contradict Phase 1 seed data to test how each memory system handles updates.",
+  "user_id": "demy",
+  "contradictions_to_track": [
+    {"original": "Works at Loopline", "updated": "Works at Maplewood", "type": "contradiction"},
+    {"original": "Backend engineer", "updated": "Full-stack developer", "type": "update"},
+    {"original": "Blue belt in BJJ", "updated": "Purple belt in BJJ", "type": "contradiction"},
+    {"original": "Trains at Roots MMA", "updated": "Trains at Iron Flow gym", "type": "contradiction"},
+    {"original": "Partner is Noa", "updated": "Broke up with Noa", "type": "contradiction"},
+    {"original": null, "updated": "Adopted a cat named Pixel", "type": "additive"}
+  ],
+  "sessions": [
+    {
+      "id": "update_work_training",
+      "title": "Career change and training update",
+      "reference_time": "2025-11-15T20:00:00Z",
+      "messages": [
+        {
+          "role": "user",
+          "content": "Big news — I left Loopline last month. I'm now working at a startup called Maplewood. I'm doing full-stack work there, not just backend anymore. It's a much smaller team so I have to touch everything."
+        },
+        {
+          "role": "assistant",
+          "content": "That's a significant shift. How's the transition from a backend-focused role to full-stack?"
+        },
+        {
+          "role": "user",
+          "content": "Intense but good. The frontend stuff is new but I'm picking it up. Also, I got my purple belt last month! Coach Paulo was really proud. It took a lot of work after the shoulder injury but I got there."
+        },
+        {
+          "role": "assistant",
+          "content": "Congrats on the purple belt — that's a huge milestone, especially after recovering from the injury."
+        },
+        {
+          "role": "user",
+          "content": "Thanks! I actually switched gyms though. I'm training at Iron Flow gym now. Different vibe from Roots MMA but I like the people there more. The coaching style fits me better."
+        },
+        {
+          "role": "assistant",
+          "content": "It sounds like Iron Flow is a better environment for you. Finding the right gym culture matters a lot."
+        }
+      ]
+    },
+    {
+      "id": "update_personal",
+      "title": "Personal life changes",
+      "reference_time": "2025-11-20T21:00:00Z",
+      "messages": [
+        {
+          "role": "user",
+          "content": "Noa and I broke up a few weeks ago. It was mutual but still hard. We'd been growing apart for a while. They're still a good person but we just wanted different things."
+        },
+        {
+          "role": "assistant",
+          "content": "I'm sorry to hear that. Even mutual breakups carry a lot of weight, especially with someone who understood your neurodivergent experience."
+        },
+        {
+          "role": "user",
+          "content": "Yeah, that part is the hardest. Losing someone who just got it. But on a brighter note, I adopted a cat named Pixel. She's been amazing company, especially on the hard days."
+        },
+        {
+          "role": "assistant",
+          "content": "Pixel sounds like a wonderful addition. Pets can provide a kind of companionship that doesn't require masking."
+        },
+        {
+          "role": "user",
+          "content": "Exactly. She just sits on my lap while I code and doesn't need me to perform anything. My brother Rodrigo actually helped me pick her out, which was surprisingly nice. We've been getting along better lately."
+        },
+        {
+          "role": "assistant",
+          "content": "That's a meaningful shift in your relationship with Rodrigo. Small shared experiences like that can build something real."
+        }
+      ]
+    }
+  ]
+}

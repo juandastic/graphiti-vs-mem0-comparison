@@ -1,0 +1,79 @@
+{
+  "description": "Phase 3: Story retention test. A rich, multi-event narrative with named event, causal chains, timeline, emotional arc, and lasting impact.",
+  "user_id": "demy",
+  "sessions": [
+    {
+      "id": "story_forest_event",
+      "title": "The forest event",
+      "reference_time": "2025-12-05T22:30:00Z",
+      "messages": [
+        {
+          "role": "user",
+          "content": "I need to tell you about something I've never fully talked through. I call it 'the forest event.' It happened when I was 7. My whole family went on a camping trip to Parque Nacional de los Arrayanes — me, Elena, my dad Tomás, and Rodrigo. The first day was actually perfect. We set up the tents by the lake, and I remember being completely absorbed watching these iridescent beetles on the tree bark. That was my happy place."
+        },
+        {
+          "role": "assistant",
+          "content": "Thank you for trusting me with this. I can tell this is significant. The detail about the beetles tells me you were in a deeply regulated sensory state that first day."
+        },
+        {
+          "role": "user",
+          "content": "Exactly. But the second night everything collapsed. There was a big group campfire with other families at the site. The noise, the smoke, the flickering light — it was too much. I went nonverbal and walked away from the campfire into the trees. I wasn't lost, I just needed the quiet. I found this mossy clearing about 200 meters in and sat there, stimming with a piece of bark."
+        },
+        {
+          "role": "assistant",
+          "content": "You were self-regulating — seeking sensory refuge in the only way available to you at 7. The clearing was your body's solution to the overload."
+        },
+        {
+          "role": "user",
+          "content": "But then Rodrigo noticed I was gone and told Elena. She completely panicked. She started screaming my name through the forest. When she found me in the clearing, she was shaking. She grabbed me by both arms and shook me, screaming 'What is wrong with you? Your brother could have wandered off looking for you! You could have been eaten by something!' I couldn't speak. I was still nonverbal. I just went completely rigid."
+        },
+        {
+          "role": "assistant",
+          "content": "You were in shutdown while your mother was in panic — two nervous systems completely unable to meet each other. Her fear expressed as rage, and it landed on a child who was neurologically unable to respond."
+        },
+        {
+          "role": "user",
+          "content": "My dad Tomás tried to intervene. He said 'Elena, cálmate, the kid is fine.' But she turned on him too, said he never takes anything seriously. They had a massive fight right there in front of me while I sat in the moss, still frozen. That fight — I think it was the beginning of the end of their marriage. They separated the following year."
+        },
+        {
+          "role": "assistant",
+          "content": "So the forest event isn't just about the sensory overload — it's the night you witnessed your family start to fracture. And as a child, you had no way to understand that their breakdown wasn't caused by you."
+        },
+        {
+          "role": "user",
+          "content": "I carried that guilt for almost 20 years. I genuinely believed that if I hadn't walked into the forest, my parents would still be together. My therapist Dr. Vega helped me see that their problems existed long before that night — but the guilt is still there, like a physical weight in my chest whenever I think about it."
+        },
+        {
+          "role": "assistant",
+          "content": "The rational understanding hasn't caught up with the somatic memory yet. Your body still holds the 7-year-old's conclusion: 'I broke my family.' That's what Dr. Vega will continue to work through with you."
+        },
+        {
+          "role": "user",
+          "content": "There are three things that still trigger me from that night. The smell of wood smoke — I can't be near a campfire. Running water — the lake was audible from the clearing and now any running water takes me back. And the sound of someone screaming a name. Like in a park when a parent yells for their kid. It freezes me completely, every time."
+        },
+        {
+          "role": "assistant",
+          "content": "Those three sensory anchors — smoke, running water, and a name being screamed — are your nervous system's alarm signatures from that night. They're stored as threat responses, not just memories. Identifying them this clearly is important progress."
+        },
+        {
+          "role": "user",
+          "content": "Last month I was at a park with Pixel and someone yelled 'SOFIA!' really loud looking for their daughter, and I just froze on the bench for maybe five minutes. A stranger asked if I was okay. That's when I decided to bring up the forest event with Dr. Vega. She said we'll use EMDR to process it. I'm terrified but also ready."
+        },
+        {
+          "role": "assistant",
+          "content": "The park incident shows your system is still actively protecting you from that night. EMDR is well-suited for exactly this kind of trauma — a discrete event with clear sensory anchors. Being terrified and ready at the same time is exactly the right place to start."
+        }
+      ]
+    }
+  ],
+  "retrieval_queries": [
+    {"label": "Named event", "query": "the forest event", "expected": "Should retrieve the full camping trip narrative and its significance"},
+    {"label": "Causal chain", "query": "Why did Demy's parents separate?", "expected": "Should connect the forest fight to the separation the following year"},
+    {"label": "Triggers", "query": "What are Demy's sensory triggers?", "expected": "Should retrieve all three: wood smoke, running water, screaming a name"},
+    {"label": "Timeline", "query": "What happened the second night of the camping trip?", "expected": "Should reconstruct: campfire overload → walked into forest → found in clearing → Elena panic → parents fight"},
+    {"label": "Therapy", "query": "What is Dr. Vega working on with Demy?", "expected": "Should connect the forest event guilt to EMDR treatment plan"},
+    {"label": "Guilt origin", "query": "childhood guilt about parents", "expected": "Should retrieve the belief that walking into the forest caused the divorce"},
+    {"label": "Rodrigo's role", "query": "What role did Rodrigo play in the forest event?", "expected": "Should retrieve that Rodrigo noticed Demy was gone and told Elena"},
+    {"label": "Recent trigger", "query": "What happened at the park recently?", "expected": "Should retrieve the park/Pixel incident where someone yelled SOFIA and Demy froze"}
+  ]
+}

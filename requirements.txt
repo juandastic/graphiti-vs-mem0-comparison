@@ -1,0 +1,10 @@
+graphiti-core[google-genai]==0.28.2
+mem0ai==1.0.7
+langchain-neo4j==0.8.0
+rank-bm25==0.2.2
+google-genai==1.68.0
+openai>=1.91.0
+qdrant-client==1.17.1
+neo4j==6.1.0
+python-dotenv==1.2.2
+tabulate==0.10.0
